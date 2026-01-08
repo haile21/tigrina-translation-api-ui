@@ -1,5 +1,5 @@
  // src/App.tsx
-import React, { useState } from 'react';
+import { useState } from 'react';
 import axios from 'axios';
 import { Tabs, TabList, TabPanel, Tab } from 'react-tabs';
 import 'react-tabs/style/react-tabs.css';
